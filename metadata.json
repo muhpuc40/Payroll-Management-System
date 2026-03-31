@@ -1,0 +1,5 @@
+{
+  "name": "Payroll Management System",
+  "description": "A full-featured payroll management system with admin and employee dashboards, attendance tracking, and payslip generation.",
+  "requestFramePermissions": []
+}
